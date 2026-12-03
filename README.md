@@ -2,7 +2,6 @@
 
 **Technical Founder & CEO @ Yuxor** — building a unified AI platform.
 
-*not hardcoding — part-time vibecoding*
 
 <img src="https://y.getyarn.io/cb4863c5-faab-41f6-affc-019243d84a03_text.gif" width="500" alt="" />
 

@@ -54,6 +54,8 @@
 
 ### 🛠️ Open Source
 
+- 🎬 **[yuxor-3d-v3](https://github.com/yucOx/yuxor-3d-v3)** — Claude Code için çizgi film kısa video skill'i: three.js + Remotion ile 55-70 sn dikey shorts; video üretim modeli yok, her kare kendi makinede çizilir · MIT · kendi projem
+
 - 🛡️ **[CallShield](https://github.com/SysAdminDoc/CallShield)** — Türkçe çeviri ve yerelleştirme bakımı · 2 merged PR: [#51](https://github.com/SysAdminDoc/CallShield/pull/51), [#56](https://github.com/SysAdminDoc/CallShield/pull/56) · v1.15.0 ve v1.16.0 içinde canlı
 - 📬 **[Thunderbird for Android](https://github.com/thunderbird/thunderbird-android)** — bildirim izni akışı düzeltmesi · [#11983](https://github.com/thunderbird/thunderbird-android/pull/11983) (incelemede)
 - 🧠 **[mem0](https://github.com/mem0ai/mem0)** — filtre & skorlama bug fix'leri · [#8109](https://github.com/mem0ai/mem0/pull/8109) / [#8110](https://github.com/mem0ai/mem0/pull/8110) / [#8111](https://github.com/mem0ai/mem0/pull/8111) (kabul kuyruğunda)
